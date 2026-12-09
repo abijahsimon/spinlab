@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPINLab: Simulated Planetary Interiors Laboratory</title>
+<meta name="description" content="Explore how UCLA’s Simulated Planetary Interiors Laboratory uses experiments, simulations and theory to study rotating fluids in planets and stars.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<header class="site-head site-head--hero">
+  <div class="wrap">
+    <a class="lockup" href="index.html">
+      <span class="ucla">UCLA</span>
+      <span class="name"><strong>SPINLab</strong><span>Simulated Planetary Interiors Laboratory</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#discoveries">Discoveries</a></li>
+        <li><a href="#facilities">Facilities</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#people">People</a></li>
+        <li><a href="#outreach">Outreach</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <p class="hero-kicker" data-enter style="--d:0">From planet to experiment</p>
+      <h1 id="hero-title" data-enter style="--d:1">How spinning<br class="br-a"> fluids<br class="br-b"> <span class="hero-accent">shape<br class="br-a"> worlds.</span></h1>
+      <p class="hero-lead" data-enter style="--d:2">We recreate planetary physics in the laboratory to understand how rotating fluids shape storms, magnetic fields and the hidden interiors of planets and stars.</p>
+      <div class="hero-actions" data-enter style="--d:3">
+        <a class="hero-cta" href="#research">Explore our research <span aria-hidden="true">↘</span></a>
+        <a class="hero-watch" href="https://www.youtube.com/user/spinlabucla"><span class="hero-play" aria-hidden="true"></span>Watch the experiments</a>
+      </div>
+    </div>
+
+    <div class="diptych" role="group" aria-label="A planetary observation beside a laboratory experiment">
+      <figure class="specimen specimen--planet">
+        <p class="specimen-index" data-enter style="--d:2"><span>01</span> / <span class="specimen-long">Planetary </span>observation</p>
+        <div class="specimen-field" data-enter-field style="--d:1;--ring:20%;--vx:19%;--vy:75.8%;--px:52.3%;--py:41.7%;--kx:28%;--ky:-32.6%;--ox:6.2%;--oy:-7.2%">
+          <svg class="specimen-ring" viewBox="0 0 240 240" aria-hidden="true" focusable="false">
+            <circle class="ring-bezel" cx="120" cy="120" r="107.5"/>
+            <circle class="ring-ticks" cx="120" cy="120" r="112.5" pathLength="360"/>
+            <circle class="ring-major" cx="120" cy="120" r="112.5" pathLength="360"/>
+            <circle class="ring-dots" cx="120" cy="120" r="118.5" pathLength="360"/>
+            <g class="ring-spin">
+              <path class="spin-arc" d="M230.9 79.6A118 118 0 0 0 160.4 9.1" pathLength="100"/>
+              <path d="M167.2 7.9 160.4 9.1 164.8 14.4"/>
+            </g>
+          </svg>
+          <div class="specimen-disc">
+            <div class="jiram-frame">
+              <img class="specimen-poster" src="assets/jup_jiram_npole_20170202_frame0-1200.jpg"
+                srcset="assets/jup_jiram_npole_20170202_frame0-600.jpg 600w, assets/jup_jiram_npole_20170202_frame0-1200.jpg 1200w"
+                sizes="(max-width: 699px) 100vw, 80vw" width="1200" height="1024" fetchpriority="high" decoding="async"
+                alt="Juno’s infrared view straight down on Jupiter’s north pole, in grayscale: a central cyclone ringed by others">
+              <video id="planet-video" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1">
+                <source src="assets/jup_jiram_npole_anim_20170202_h264.mp4" type="video/mp4">
+              </video>
+            </div>
+            <span class="spot" aria-hidden="true"></span>
+          </div>
+          <svg class="specimen-marks" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <g class="mark-axis" transform="translate(2.3 -8.3)"><path d="M50 43.5v4M50 52.5v4M43.5 50h4M52.5 50h4"/><circle cx="50" cy="50" r="1"/></g>
+          </svg>
+          <button class="hotspot hotspot--pole" type="button" data-pair="axis" aria-expanded="false" aria-describedby="tip-planet-a" data-place="above">a<span class="visually-hidden">: the pole</span></button>
+          <span class="hotspot-tip hotspot-tip--pole" role="tooltip" id="tip-planet-a" data-place="above">A central cyclone sits right on Jupiter’s north pole.</span>
+          <button class="hotspot hotspot--track" type="button" data-pair="eddy" aria-expanded="false" aria-describedby="tip-planet-b"><span class="track-key">b</span><span class="visually-hidden">: one cyclone</span></button>
+          <span class="hotspot-tip hotspot-tip--track" role="tooltip" id="tip-planet-b">One of the eight cyclones surrounding Jupiter’s north pole.</span>
+          <button class="hotspot hotspot--spin" type="button" data-pair="spin" style="--x:89.5%;--y:11%" aria-expanded="false" aria-describedby="tip-planet-spin">Ω<span class="visually-hidden">: direction of spin</span></button>
+          <span class="hotspot-tip" role="tooltip" id="tip-planet-spin" style="--x:89.5%;--y:11%">Seen from above its north pole, Jupiter spins counterclockwise.</span>
+        </div>
+        <figcaption class="specimen-caption" data-enter style="--d:3">
+          <strong>Jupiter’s north polar cyclones</strong>
+          <span class="specimen-source">Juno · <abbr title="Jovian Infrared Auroral Mapper">JIRAM</abbr> infrared · 3-hour time-lapse</span>
+        </figcaption>
+      </figure>
+
+      <div class="diptych-link" aria-hidden="true" data-enter-link>
+        <span class="link-line"></span>
+        <span class="link-node"></span>
+        <span class="link-line"></span>
+      </div>
+
+      <figure class="specimen specimen--lab" data-frame="rotating">
+        <p class="specimen-index" data-enter style="--d:2.4"><span>02</span> / <span class="specimen-long">Laboratory </span>experiment</p>
+        <div class="specimen-field" data-enter-field style="--d:1.6;--vx:53.6%;--vy:24.0%">
+          <svg class="specimen-ring" viewBox="0 0 240 240" aria-hidden="true" focusable="false">
+            <circle class="ring-bezel" cx="120" cy="120" r="107.5"/>
+            <circle class="ring-ticks" cx="120" cy="120" r="112.5" pathLength="360"/>
+            <circle class="ring-major" cx="120" cy="120" r="112.5" pathLength="360"/>
+            <circle class="ring-dots" cx="120" cy="120" r="118.5" pathLength="360"/>
+            <g class="ring-spin">
+              <path class="spin-arc" d="M230.9 79.6A118 118 0 0 0 160.4 9.1" pathLength="100"/>
+              <path d="M167.2 7.9 160.4 9.1 164.8 14.4"/>
+            </g>
+          </svg>
+          <div class="specimen-disc">
+            <img class="specimen-poster" src="assets/hero-tank-rotating-loop-poster.jpg" width="400" height="400" decoding="async"
+              alt="Seen from a camera turning with the tank, teal and red dye trace vortices that hold their places in the water"
+              data-alt-lab="Seen from above, teal and red dye trace swirling vortices in a rotating tank of water">
+            <video id="hero-video" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1">
+              <source src="assets/hero-tank-rotating-loop.mp4" type="video/mp4">
+            </video>
+            <span class="spot" aria-hidden="true"></span>
+          </div>
+          <svg class="specimen-marks" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <g class="mark-axis"><path d="M50 43.5v4M50 52.5v4M43.5 50h4M52.5 50h4"/><circle cx="50" cy="50" r="1"/></g>
+          </svg>
+          <button class="hotspot" type="button" data-pair="axis" style="--x:54.5%;--y:54.5%" aria-expanded="false" aria-describedby="tip-lab-a">a<span class="visually-hidden">: the rotation axis</span></button>
+          <span class="hotspot-tip" role="tooltip" id="tip-lab-a" style="--x:54.5%;--y:54.5%">The tank turns about this axis, the lab’s stand-in for the pole.</span>
+          <button class="hotspot hotspot--track" type="button" data-pair="eddy" aria-expanded="false" aria-describedby="tip-lab-b"><span class="track-key">b</span><span class="visually-hidden">: a vortex in the tank</span></button>
+          <span class="hotspot-tip hotspot-tip--track" role="tooltip" id="tip-lab-b"><span class="when-rotating">Dye marks a vortex core. Turning with the tank, we see it hold its place.</span><span class="when-lab">Dye marks the core of a vortex as the tank carries it around the axis.</span></span>
+          <button class="hotspot hotspot--spin" type="button" data-pair="spin" style="--x:89.5%;--y:11%" aria-expanded="false" aria-describedby="tip-lab-spin">Ω<span class="visually-hidden">: direction of spin</span></button>
+          <span class="hotspot-tip" role="tooltip" id="tip-lab-spin" style="--x:89.5%;--y:11%">The 14-inch tank spins counterclockwise too.<span class="when-rotating"> This view turns with it.</span><span class="when-lab"> This view is from the room.</span></span>
+          <button class="motion-toggle" type="button" id="motion-toggle" aria-controls="planet-video hero-video" hidden>
+            <span class="motion-icon" aria-hidden="true"></span><span class="visually-hidden" id="motion-label">Pause both videos</span>
+          </button>
+        </div>
+        <figcaption class="specimen-caption" data-enter style="--d:3.4">
+          <strong>Vortices in rotating fluids</strong>
+          <span class="specimen-source">UCLA · SPINLab</span>
+          <fieldset class="frame-switch" hidden>
+            <legend class="visually-hidden">View the tank from</legend>
+            <label><input type="radio" name="tank-frame" value="lab"><span>Lab<span class="frame-word"> frame</span><span class="visually-hidden">: the room, as the tank spins</span></span></label>
+            <label><input type="radio" name="tank-frame" value="rotating" checked><span>Rotating<span class="frame-word"> frame</span><span class="visually-hidden">: a camera turning with the tank</span></span></label>
+          </fieldset>
+        </figcaption>
+      </figure>
+
+      <p class="diptych-thesis" data-enter style="--d:4">Different scales. <em>Shared physics.</em></p>
+    </div>
+  </div>
+
+  <div class="hero-foot">
+    <p>Jupiter: time-lapse of three Juno mosaics from 2 Feb 2017, with frames interpolated between them. Data NASA/JPL-Caltech/SwRI/ASI/INAF/JIRAM; processing Björn Jónsson, <a href="https://creativecommons.org/licenses/by-nc-nd/3.0/">CC BY-NC-ND 3.0</a>, via <a href="https://www.planetary.org/video/movie-of-jupiters-north-pole">The Planetary Society</a> · Tank footage: DIYnamics / UCLA SPINLab</p>
+  </div>
+</section>
+
+<section class="intro" aria-labelledby="intro-title">
+  <div class="wrap">
+    <h2 id="intro-title" class="bar">Who we are</h2>
+    <p>SPINLab is the Simulated Planetary Interiors Laboratory in UCLA's Department of Earth, Planetary, and Space Sciences, led by Professor Jonathan Aurnou. Since 2004 we have designed and built our own rotating experiments. We pair them with simulations and theory to study how fluids move inside planets and stars, and in their atmospheres.</p>
+  </div>
+</section>
+
+<section class="tint" id="research" aria-labelledby="questions-title">
+  <div class="wrap">
+    <h2 id="questions-title" class="bar">Four questions drive our research</h2>
+    <p class="section-intro">We pair observations of planets, moons and stars with experiments and models that help explain what we see.</p>
+
+    <div class="questions">
+      <article class="question">
+        <div class="research-pair">
+          <figure>
+            <figcaption>Jupiter’s cloud bands</figcaption>
+            <img class="research-image" src="assets/research/jupiter-hubble.webp" width="720" height="720" loading="lazy" decoding="async" alt="Hubble view of Jupiter with parallel cloud belts and the Great Red Spot">
+          </figure>
+          <figure>
+            <figcaption>SPINLab jet model</figcaption>
+            <img class="research-image" src="assets/lab/zonal-flows.jpg" width="307" height="307" loading="lazy" decoding="async" alt="Model of planetary zonal flow with brightly colored bands wrapping around a sphere">
+          </figure>
+        </div>
+        <h3>How deep do Jupiter's winds go?</h3>
+        <p>Turbulence deep below can drive jets like Jupiter's stripes. Our tanks show how, and spacecraft data now let us test it.</p>
+        <a class="more" href="jupiter.html">Planetary atmospheres and jets</a>
+      </article>
+
+      <article class="question">
+        <div class="research-pair">
+          <figure>
+            <figcaption>Earth’s magnetic field</figcaption>
+            <img class="research-image" src="assets/research/earth-magnetic-field.webp" width="720" height="576" loading="lazy" decoding="async" alt="NASA visualization of magnetic field lines curving around Earth">
+          </figure>
+          <figure>
+            <figcaption>SPINLab RoMag apparatus</figcaption>
+            <img class="research-image" src="assets/research/romag-apparatus.webp" width="720" height="576" loading="lazy" decoding="async" alt="Close-up of the copper-colored electromagnet and mounting hardware on the RoMag apparatus">
+          </figure>
+        </div>
+        <h3>What keeps Earth's magnetic field alive?</h3>
+        <p>Liquid iron churning in Earth's core makes our magnetic field. We spin liquid metal inside a magnet to see how rotation and magnetism steer that flow.</p>
+        <a class="more" href="#romag">Planetary interiors and magnetic fields</a>
+      </article>
+
+      <article class="question">
+        <div class="research-pair">
+          <figure>
+            <figcaption>The Sun’s surface</figcaption>
+            <img class="research-image" src="assets/research/sun-photosphere.webp" width="720" height="720" loading="lazy" decoding="async" alt="Visible-light image of the solar photosphere with dark sunspots">
+          </figure>
+          <figure>
+            <figcaption>Rotating convection</figcaption>
+            <img class="research-image research-image--cover" src="assets/research/rotating-convection.webp" width="516" height="516" loading="lazy" decoding="async" alt="Green dye revealing small convection cells across a rotating tank viewed from above">
+          </figure>
+        </div>
+        <h3>How do planets and stars move their heat?</h3>
+        <p>Hot fluid rises and cool fluid sinks. Rotation reshapes that motion, and with it how fast a planet or star loses heat.</p>
+        <a class="more" href="#nomag">Rotating turbulence and convection</a>
+      </article>
+
+      <article class="question">
+        <div class="research-pair">
+          <figure>
+            <figcaption>Europa’s icy surface</figcaption>
+            <img class="research-image" src="assets/research/europa-galileo.webp" width="720" height="474" loading="lazy" decoding="async" alt="Galileo mosaic of Europa’s ice crust crossed by long reddish fractures">
+          </figure>
+          <figure>
+            <figcaption>Flow driven by libration</figcaption>
+            <img class="research-image" src="assets/research/libration-rolls.webp" width="225" height="180" loading="lazy" decoding="async" alt="Bright horizontal rolls in the fluid inside SPINLab’s libration experiment">
+          </figure>
+        </div>
+        <h3>What stirs the oceans hidden inside moons?</h3>
+        <p>Moons wobble as they orbit. We rock spinning containers the same way to see how that wobble churns the liquid inside.</p>
+        <a class="more" href="#libration">Tides, libration and hidden oceans</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="feature on-dark" id="discoveries" aria-labelledby="feature-title">
+  <div class="wrap">
+    <div>
+      <h2 id="feature-title">How a garbage can helped explain Jupiter</h2>
+      <p>For centuries, astronomers could see Jupiter's stripes but not how deep its winds reach. Jon Aurnou and colleagues in Marseille spun a large tank fast enough to curve its water surface into a bowl, standing in for a planet's curved shape. Alternating jets formed on their own.</p>
+      <ol class="steps">
+        <li><strong>2017</strong><span>In the lab: turbulence deep in the tank produces lasting, Jupiter-like jets. Published in Nature Physics.</span></li>
+        <li><strong>2018</strong><span>At Jupiter: gravity data from NASA's Juno show the jets reach about 3,000 km below the clouds.</span></li>
+      </ol>
+      <div class="actions"><a class="btn" href="jupiter.html">Read the story</a></div>
+    </div>
+    <figure>
+      <div class="disc"><img src="assets/lab/zonal-flows.jpg" alt="A simulated planet striped with alternating jets, red at the equator"></div>
+      <figcaption>Modeling planetary zonal flows, from the SPINLab image archive</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="publications" aria-labelledby="papers-title">
+  <div class="wrap">
+    <div class="head-row">
+      <h2 id="papers-title" class="bar">Latest research</h2>
+      <a href="https://spinlab.epss.ucla.edu/publications/">All publications</a>
+    </div>
+    <ul class="papers">
+      <li>
+        <div class="when"><b>2026</b>Physical Review Letters</div>
+        <div>
+          <h3><a href="https://doi.org/10.1103/pc8y-j7g8">Diffusivity-free turbulence in liquid metal rotating Rayleigh-Bénard convection experiments</a></h3>
+          <p class="cite">Abbate, Xu, Vogt, Horn, Julien and Aurnou.</p>
+        </div>
+      </li>
+      <li>
+        <div class="when"><b>2026</b>Communications Physics</div>
+        <div>
+          <h3><a href="https://www.nature.com/articles/s42005-026-02841-y">Electrical conductivity structure drives anomalous and potentially time-varying magnetic fields at Uranus and Neptune</a></h3>
+          <p class="cite">Chi, Soderlund, Aurnou, Cao, Masters and Melin.</p>
+        </div>
+      </li>
+      <li>
+        <div class="when"><b>2026</b>Bulletin of the American Meteorological Society</div>
+        <div>
+          <h3><a href="https://doi.org/10.1175/BAMS-D-24-0011.1">Tabletop atmospheric rivers</a></h3>
+          <p class="cite">Aurnou, Moscoso, Cavallo, Church, Gonzalez, Landayan, Ruppert and Tripoli.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="tint" aria-labelledby="methods-title">
+  <div class="wrap">
+    <h2 id="methods-title" class="bar">How we work</h2>
+    <div class="methods">
+      <div>
+        <h3>Experiments</h3>
+        <p>We design and build rotating devices on site, filled with water or liquid gallium, and measure the flows inside them.</p>
+      </div>
+      <div>
+        <h3>Simulations</h3>
+        <p>Computer models reach conditions our tanks cannot, and test the same ideas from another direction.</p>
+      </div>
+      <div>
+        <h3>Theory</h3>
+        <p>Scaling laws connect a 20 cm tank to a planet, so results in the lab can be carried over to Earth, Jupiter and the stars.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="facilities" aria-labelledby="machines-title">
+  <div class="wrap">
+    <div class="head-row">
+      <h2 id="machines-title" class="bar">The machines we build</h2>
+      <a href="https://spinlab.epss.ucla.edu/">Facilities and methods</a>
+    </div>
+    <div class="machines">
+      <figure class="machine" id="romag"><a href="https://www.youtube.com/watch?v=G1qwMHkboDY">
+        <img src="assets/video/G1qwMHkboDY.jpg" alt="Video still from A Day in the Life of RoMag">
+        <h3>RoMag</h3><p>Rotating magnetoconvection in liquid gallium, running since 2004</p></a></figure>
+      <figure class="machine" id="nomag"><a href="https://www.youtube.com/watch?v=Et6mnyn9PzE">
+        <img src="assets/video/Et6mnyn9PzE.jpg" alt="Video still from The Grandeur of NoMag">
+        <h3>NoMag</h3><p>A larger rotating convection device for strongly turbulent flows</p></a></figure>
+      <figure class="machine"><a href="https://www.youtube.com/watch?v=KReD8z4rRXA">
+        <img src="assets/video/KReD8z4rRXA.jpg" alt="Video still from Coreaboloid: The Laboratory SOP">
+        <h3>Coreaboloid</h3><p>Models convection at low latitudes in planetary cores</p></a></figure>
+      <figure class="machine" id="libration"><a href="https://www.youtube.com/watch?v=WGe-vLsm9Ho">
+        <img src="assets/video/WGe-vLsm9Ho.jpg" alt="Video still from Ellipsoidal Shell Libration: The Movie">
+        <h3>Libration experiment</h3><p>Since 2007: bodies that spin and wobble at once</p></a></figure>
+    </div>
+  </div>
+</section>
+
+<section class="classroom" id="outreach" aria-labelledby="diy-title">
+  <div class="wrap">
+    <img src="assets/diynamics-classroom.jpg" alt="Two students watch green dye swirl in a small rotating tank on a lab bench">
+    <div class="copy">
+      <h2 id="diy-title" class="bar">The same physics, on a classroom table</h2>
+      <p>DIYnamics turns our research into a rotating tank that teachers can build from LEGO parts. Students watch storms, ocean currents and atmospheric rivers form in front of them, then explain what they saw.</p>
+      <p>Every fall we also bring our largest tanks to Exploring Your Universe, UCLA's public science day.</p>
+      <div class="actions"><a class="btn dark" href="https://diynamics.ucla.edu/">Visit DIYnamics</a><a class="btn dark" href="https://spinlab.epss.ucla.edu/outreach/">More outreach</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="people" aria-labelledby="people-title">
+  <div class="wrap">
+    <div class="head-row">
+      <h2 id="people-title" class="bar">The people in the lab</h2>
+      <a href="https://spinlab.epss.ucla.edu/team-2/">Current team</a>
+    </div>
+    <div class="people">
+      <figure class="person"><img src="assets/lab/jon-aurnou-newsletter.jpg" alt="Jonathan Aurnou" style="object-position: 33% 50%"><h3>Jonathan Aurnou</h3><p>Professor and lab director</p></figure>
+      <figure class="person"><img src="assets/lab/jewel-abbate.jpg" alt="Jewel Abbate"><h3>Jewel Abbate</h3><p>Planetary core convection</p></figure>
+      <figure class="person"><img src="assets/lab/yufan-xu.jpg" alt="Yufan Xu"><h3>Yufan Xu</h3><p>Liquid-metal magnetoconvection</p></figure>
+      <figure class="person"><img src="assets/lab/cy-david.jpg" alt="Cy David"><h3>Cy David</h3><p>Graduate student</p></figure>
+    </div>
+    <div class="join">
+      <p>We look for students with a background in applied, engineering or mathematical physics, and other creative thinkers.</p>
+      <a class="btn dark" href="https://epss.ucla.edu/jonathan-aurnou/">Contact Professor Aurnou</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <a class="lockup" href="index.html"><span class="ucla">UCLA</span><span class="name"><strong>Earth, Planetary, and Space Sciences</strong><span>College of Letters and Science, Division of Physical Sciences</span></span></a>
+      <p style="margin-top:18px">SPINLab, Department of Earth, Planetary, and Space Sciences, University of California, Los Angeles, CA 90095</p>
+    </div>
+    <div>
+      <strong>Explore</strong>
+      <ul><li><a href="#research">Research</a></li><li><a href="#publications">Publications</a></li><li><a href="#people">People</a></li><li><a href="https://www.youtube.com/user/spinlabucla">SPINLab on YouTube</a></li></ul>
+    </div>
+    <div>
+      <strong>Support</strong>
+      <p>Our research is funded by the National Science Foundation and NASA.</p>
+    </div>
+    <p class="fine">Jupiter polar imagery: NASA/JPL-Caltech/SwRI/ASI/INAF/JIRAM. Rotating-tank footage and stills: DIYnamics / UCLA SPINLab. Lab images and portraits: SPINLab website and the UCLA EPSS newsletter.<br>
+      Research images · <a href="https://science.nasa.gov/asset/hubble/jupiter-2019/">Jupiter</a> (NASA, ESA, A. Simon/GSFC and M.H. Wong/UC Berkeley) · <a href="https://svs.gsfc.nasa.gov/20068">Earth</a> (NASA Goddard Space Flight Center Conceptual Image Lab) · <a href="https://svs.gsfc.nasa.gov/4269">Sun</a> (NASA Scientific Visualization Studio, SDO/HMI) · <a href="https://science.nasa.gov/missions/europa-clipper/europa-clipper-resources/europas-stunning-surface/">Europa</a> (NASA/JPL-Caltech/SETI Institute).
+    </p>
+  </div>
+</footer>
+
+<script>
+  // Playback: both videos play together while the diptych is in view, and one button pauses both.
+  (() => {
+    const hero = document.querySelector('.hero');
+    const videos = [...hero.querySelectorAll('.specimen-disc video')];
+    const toggle = document.getElementById('motion-toggle');
+    const label = document.getElementById('motion-label');
+    const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+    const live = () => videos.filter(v => !v.classList.contains('is-broken'));
+    let inView = !('IntersectionObserver' in window);
+    // The visitor's own choice wins over the reduced-motion default once they press the button.
+    let wantsPlayback = !reducedMotion.matches;
+
+    function updatePlayback() {
+      const go = inView && wantsPlayback && !document.hidden && !hero.classList.contains('is-held');
+      live().forEach(v => {
+        if (!go) { v.pause(); return; }
+        if (v.preload === 'none') v.preload = 'auto';
+        // Autoplay blocked: keep the still posters and leave the play button available.
+        v.play().catch(updateControl);
+      });
+    }
+
+    function updateControl() {
+      const playing = live().some(v => !v.paused);
+      label.textContent = playing ? 'Pause both videos' : 'Play both videos';
+      toggle.classList.toggle('is-playing', playing);
+      hero.classList.toggle('is-moving', playing);
+    }
+
+    videos.forEach(v => {
+      v.addEventListener('playing', () => {
+        v.classList.add('has-frame');
+        updateControl();
+      });
+      v.addEventListener('pause', updateControl);
+      // A video that can't load keeps its poster; the button goes only when neither can play.
+      v.addEventListener('error', () => {
+        v.classList.remove('has-frame');
+        v.classList.add('is-broken');
+        toggle.hidden = !live().length;
+        updateControl();
+      }, true);
+    });
+    toggle.addEventListener('click', () => {
+      inView = true;
+      wantsPlayback = !live().some(v => !v.paused);
+      updatePlayback();
+      updateControl();
+    });
+    reducedMotion.addEventListener('change', () => {
+      wantsPlayback = !reducedMotion.matches;
+      updatePlayback();
+    });
+    document.addEventListener('visibilitychange', updatePlayback);
+    hero.addEventListener('tankframe', () => {
+      toggle.hidden = !live().length;
+      updateControl();
+    });
+
+    toggle.hidden = false;
+    updateControl();
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(([entry]) => {
+        inView = entry.isIntersecting;
+        updatePlayback();
+      }, { threshold: 0.25 }).observe(hero.querySelector('.diptych'));
+    } else {
+      updatePlayback();
+    }
+  })();
+  // Figure marks: hover or focus previews a note, click or tap pins it.
+  (() => {
+    const spots = [...document.querySelectorAll('.hotspot')];
+    const tipFor = b => document.getElementById(b.getAttribute('aria-describedby'));
+
+    // Keep a note inside the viewport, however small the field it belongs to.
+    // Measured from the marker, not the note, so a running transition can't skew it.
+    function fit(button) {
+      const tip = tipFor(button);
+      const r = button.getBoundingClientRect();
+      const center = r.left + r.width / 2;
+      const half = tip.offsetWidth / 2;
+      const pad = 12;
+      const shift = Math.min(0, innerWidth - pad - (center + half)) + Math.max(0, pad - (center - half));
+      tip.style.setProperty('--shift', `${Math.round(shift)}px`);
+    }
+    function close(except) {
+      spots.forEach(b => { if (b !== except) b.setAttribute('aria-expanded', 'false'); });
+    }
+
+    spots.forEach(b => {
+      // Hover previews only for a real mouse; on touch, a tap pins instead (no sticky hover).
+      b.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') { fit(b); b.classList.add('is-hover'); } });
+      b.addEventListener('pointerleave', () => b.classList.remove('is-hover'));
+      b.addEventListener('focus', () => fit(b));
+      b.addEventListener('click', () => {
+        const open = b.getAttribute('aria-expanded') !== 'true';
+        close(b);
+        b.setAttribute('aria-expanded', String(open));
+        if (open) fit(b);
+      });
+    });
+    // Escape hides the note without moving focus (WCAG 1.4.13).
+    document.addEventListener('keydown', e => {
+      if (e.key !== 'Escape') return;
+      close();
+      spots.forEach(b => { if (b === document.activeElement || b.classList.contains('is-hover')) b.classList.add('is-dismissed'); });
+    });
+    spots.forEach(b => {
+      const reset = () => b.classList.remove('is-dismissed');
+      b.addEventListener('blur', reset);
+      b.addEventListener('pointerleave', reset);
+      b.addEventListener('click', reset);
+    });
+    document.addEventListener('click', e => { if (!e.target.closest('.hotspot')) close(); });
+  })();
+  // The marks ride on the features as the videos play. Positions are % of each disc, one per frame,
+  // measured from the video files themselves: Jupiter's polar cyclone (a) and one of its ring of
+  // cyclones (b) by template matching, and the tank vortex's dye-dark core (b).
+  (() => {
+    const hero = document.querySelector('.hero');
+    const parse = s => s.split(' ').map(p => p.split(',').map(Number));
+    const rigs = [
+      { fig: 'planet', fps: 30, ring: 20, side: -1,
+        pole: parse('52.3,41.7 52.3,41.7 52.3,41.7 52.3,41.7 52.3,41.7 52.3,41.7 52.3,41.7 52.3,41.7 52.3,41.7 52.3,41.7 52.3,41.7 52.4,41.7 52.4,41.7 52.4,41.7 52.4,41.7 52.4,41.7 52.4,41.7 52.4,41.7 52.4,41.7 52.4,41.7 52.4,41.7 52.5,41.7 52.5,41.7 52.5,41.7 52.5,41.7 52.5,41.7 52.5,41.7 52.5,41.7 52.5,41.7 52.5,41.7 52.5,41.7 52.5,41.7 52.4,41.7 52.4,41.7 52.4,41.8 52.4,41.8 52.4,41.8 52.4,41.8 52.4,41.8 52.4,41.8 52.4,41.8 52.4,41.8 52.4,41.8 52.4,41.8 52.4,41.8 52.4,41.8 52.4,41.8 52.3,41.8 52.3,41.8 52.3,41.8 52.3,41.8 52.3,41.8 52.3,41.8 52.3,41.8 52.3,41.8 52.3,41.8 52.2,41.7 52.2,41.7 52.1,41.7 52.1,41.7 52.1,41.7 52.1,41.7 52.1,41.7 52.1,41.7 52.0,41.7 52.0,41.7 52.0,41.7 52.0,41.7 51.9,41.7 51.9,41.6 51.9,41.6 51.8,41.6 51.8,41.6 51.8,41.6 51.8,41.6 51.7,41.6 51.7,41.6 51.7,41.5 51.7,41.5 51.7,41.5 51.7,41.5 51.6,41.4 51.6,41.4 51.6,41.4 51.6,41.4 51.6,41.4 51.6,41.4 51.6,41.4 51.6,41.4 51.6,41.4 51.6,41.4 51.6,41.4 51.5,41.4 51.5,41.4 51.5,41.3 51.5,41.3 51.5,41.3 51.5,41.3 51.5,41.3 51.5,41.3 51.5,41.3 51.5,41.3 51.4,41.3 51.4,41.3 51.4,41.3 51.4,41.3 51.4,41.3 51.4,41.3 51.4,41.3 51.3,41.3 51.3,41.3 51.3,41.3 51.3,41.3 51.3,41.3 51.3,41.3 51.3,41.3 51.3,41.3 51.3,41.3 51.3,41.3 51.3,41.3 51.2,41.3 51.2,41.3 51.2,41.3 51.2,41.3 51.2,41.3'),
+        b: parse('19.0,75.8 19.0,75.8 19.0,75.8 19.0,75.8 19.0,75.8 19.0,75.8 19.0,75.7 19.0,75.7 19.0,75.7 19.0,75.7 19.0,75.7 19.0,75.7 19.0,75.7 19.0,75.7 19.0,75.7 18.9,75.7 18.9,75.7 18.9,75.7 18.9,75.7 18.9,75.6 18.9,75.6 18.8,75.6 18.8,75.6 18.8,75.6 18.8,75.6 18.8,75.5 18.8,75.5 18.8,75.5 18.8,75.5 18.8,75.5 18.8,75.5 18.8,75.5 18.8,75.4 18.8,75.4 18.8,75.4 18.8,75.4 18.8,75.4 18.8,75.4 18.8,75.3 18.8,75.3 18.8,75.3 18.8,75.3 18.7,75.3 18.7,75.3 18.7,75.3 18.7,75.3 18.7,75.3 18.7,75.3 18.7,75.3 18.7,75.3 18.7,75.3 18.7,75.2 18.7,75.2 18.7,75.2 18.7,75.2 18.7,75.2 18.7,75.2 18.7,75.2 18.7,75.2 18.7,75.2 18.7,75.2 18.7,75.2 18.7,75.2 18.7,75.2 18.7,75.2 18.7,75.2 18.7,75.2 18.7,75.2 18.7,75.2 18.7,75.2 18.7,75.2 18.7,75.2 18.7,75.1 18.7,75.1 18.7,75.1 18.8,75.1 18.8,75.1 18.8,75.1 18.8,75.1 18.8,75.0 18.8,75.0 18.8,75.0 18.8,75.0 18.8,75.0 18.8,75.0 18.8,75.0 18.8,75.0 18.8,75.0 18.8,75.0 18.8,75.0 18.8,75.0 18.8,75.0 18.8,75.0 18.8,75.0 18.8,74.9 18.8,74.9 18.8,74.9 18.8,74.9 18.8,74.9 18.8,74.9 18.8,74.8 18.8,74.8 18.8,74.8 18.8,74.8 18.8,74.8 18.8,74.8 18.8,74.7 18.8,74.7 18.8,74.7 18.7,74.7 18.7,74.7 18.7,74.7 18.7,74.6 18.7,74.6 18.7,74.6 18.7,74.6 18.7,74.6 18.7,74.5 18.7,74.5 18.7,74.5 18.7,74.5 18.7,74.5 18.7,74.5 18.7,74.5 18.7,74.5') },
+      { fig: 'lab', fps: 29.97, ring: 19, side: -1,
+        b: parse('53.6,24.0 53.6,24.0 53.6,24.0 53.7,23.9 53.7,23.9 53.6,23.9 53.6,23.9 53.5,23.9 53.5,23.8 53.5,23.8 53.6,23.8 53.6,23.8 53.7,23.8 53.7,23.8 53.7,23.8 53.7,23.8 53.7,23.8 53.7,23.7 53.7,23.7 53.7,23.7 53.7,23.7 53.7,23.7 53.7,23.7 53.8,23.7 53.8,23.8 53.8,23.8 53.8,23.8 53.7,23.8 53.7,23.8 53.7,23.8 53.7,23.7 53.7,23.7 53.7,23.7 53.7,23.7 53.7,23.7 53.7,23.7 53.7,23.7 53.6,23.7 53.6,23.7 53.6,23.7 53.6,23.7 53.7,23.7 53.7,23.7 53.7,23.7 53.7,23.7 53.6,23.7 53.6,23.7 53.6,23.7 53.6,23.7 53.6,23.7 53.6,23.7 53.6,23.7 53.6,23.7 53.6,23.7 53.6,23.7 53.6,23.7 53.5,23.7 53.5,23.7 53.5,23.7 53.5,23.7 53.5,23.7 53.5,23.7 53.5,23.7 53.5,23.7 53.5,23.7 53.5,23.7 53.5,23.7 53.5,23.7 53.5,23.7 53.4,23.8 53.4,23.8 53.4,23.9 53.4,23.9 53.4,23.9 53.4,23.9 53.5,23.9 53.5,23.9 53.4,23.9 53.3,23.8 53.3,23.8 53.2,23.8 53.2,23.8 53.3,23.7 53.4,23.7 53.5,23.7 53.5,23.7 53.5,23.7 53.5,23.7 53.5,23.7 53.5,23.7 53.5,23.7 53.5,23.7 53.6,23.7 53.6,23.7 53.6,23.7 53.7,23.7 53.7,23.7 53.7,23.8 53.7,23.8 53.7,23.8 53.6,23.7 53.6,23.7 53.6,23.7 53.5,23.7 53.5,23.7 53.5,23.7 53.5,23.7 53.5,23.7 53.6,23.7 53.5,23.7 53.6,23.7 53.6,23.7 53.6,23.7 53.6,23.7 53.6,23.7 53.6,23.7 53.6,23.7 53.6,23.7 53.6,23.7 53.6,23.7 53.6,23.7 53.6,23.7 53.6,23.7 53.6,23.7 53.7,23.7 53.7,23.7 53.7,23.7 53.7,23.7 53.7,23.7 53.7,23.7 53.7,23.7 53.7,23.7 53.7,23.7 53.7,23.7 53.7,23.7 53.7,23.7 53.7,23.7 53.7,23.7 53.7,23.8 53.7,23.8 53.7,23.8 53.7,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.9 53.8,23.9 53.8,23.9 53.8,23.9 53.8,23.9 53.8,23.9 53.8,23.9 53.8,23.9 53.8,23.9 53.8,23.9 53.8,23.9 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.8 53.8,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.7,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.8,23.7 53.7,23.7 53.7,23.8 53.7,23.8 53.6,23.8 53.6,23.9 53.6,23.9') },
+    ].map(r => {
+      const field = document.querySelector(`.specimen--${r.fig} .specimen-field`);
+      return { ...r, field, video: field.querySelector('video'), tip: field.querySelector('.hotspot-tip--track'), axis: field.querySelector('.mark-axis') };
+    });
+    const pc = v => `${v.toFixed(2)}%`;
+    // The tank in two reference frames: as filmed from the room, and turned back into the tank's own frame.
+    // Each view has its own loop, poster and vortex track; in the room view b's letter sits on the outer side.
+    const tankViews = {
+      rotating: { src: 'assets/hero-tank-rotating-loop.mp4', poster: 'assets/hero-tank-rotating-loop-poster.jpg', side: -1,
+        b: rigs.find(r => r.fig === 'lab').b },
+      lab: { src: 'assets/hero-tank-loop.mp4', poster: 'assets/hero-tank-loop-poster.jpg', side: 1,
+        b: parse('28.4,35.8 27.9,36.6 27.4,37.5 26.9,38.3 26.5,39.2 26.1,40.0 25.8,40.9 25.4,41.9 25.1,42.8 24.9,43.7 24.7,44.7 24.5,45.7 24.3,46.6 24.2,47.6 24.1,48.5 24.1,49.5 24.1,50.5 24.1,51.4 24.2,52.4 24.3,53.4 24.5,54.3 24.6,55.3 24.8,56.2 25.1,57.1 25.4,58.1 25.7,59.0 26.0,59.9 26.4,60.8 26.8,61.6 27.2,62.5 27.7,63.3 28.2,64.1 28.7,64.9 29.4,65.7 29.9,66.5 30.6,67.2 31.2,67.9 31.9,68.5 32.5,69.1 33.3,69.8 34.2,70.3 35.1,70.9 35.9,71.3 36.8,71.8 37.6,72.3 38.3,72.6 39.1,73.1 40.0,73.5 41.0,74.0 42.0,74.5 42.9,74.7 43.7,75.0 44.5,75.2 45.3,75.5 46.3,75.6 47.3,75.7 48.2,75.8 49.2,75.9 50.2,75.8 51.1,75.8 52.0,75.8 53.0,75.7 54.0,75.5 54.8,75.4 55.7,75.2 56.7,75.1 57.6,74.8 58.4,74.5 59.2,74.1 60.2,73.7 61.1,73.2 62.0,72.9 62.9,72.4 63.8,71.9 64.6,71.4 65.3,70.8 66.1,70.2 66.8,69.6 67.5,69.0 68.3,68.3 68.9,67.6 69.6,66.8 70.2,66.1 70.8,65.4 71.3,64.6 71.8,63.8 72.4,62.9 72.8,62.1 73.2,61.3 73.7,60.4 74.0,59.5 74.4,58.6 74.6,57.7 74.8,56.8 75.0,55.8 75.3,54.9 75.4,53.9 75.6,53.0 75.6,52.0 75.7,51.1 75.7,50.1 75.7,49.2 75.6,48.2 75.5,47.3 75.3,46.3 75.1,45.4 75.0,44.5 74.7,43.5 74.4,42.7 74.2,41.7 73.8,40.8 73.5,39.9 73.0,38.9 72.6,38.1 72.2,37.4 71.7,36.5 71.1,35.7 70.5,34.9 69.9,34.2 69.3,33.5 68.6,32.7 68.0,32.0 67.3,31.4 66.6,30.7 65.8,30.2 65.1,29.5 64.3,29.0 63.4,28.5 62.6,28.0 61.9,27.5 61.0,27.1 60.1,26.7 59.2,26.3 58.2,26.0 57.4,25.7 56.4,25.4 55.5,25.2 54.5,25.0 53.6,24.8 52.6,24.7 51.7,24.7 50.7,24.6 49.7,24.6 48.8,24.6 47.9,24.6 46.9,24.7 46.0,24.8 45.0,24.9 44.1,25.2 43.1,25.4 42.2,25.7 41.3,26.0 40.4,26.4 39.5,26.8 38.6,27.2 37.7,27.5 36.9,28.0 36.0,28.5 35.2,29.0 34.4,29.6 33.7,30.2 32.9,30.8 32.2,31.4 31.6,32.1 30.8,32.8 30.2,33.6 29.6,34.3 29.0,35.0') },
+    };
+
+    function place(r) {
+      const f = (r.video.currentTime || 0) * r.fps, k = f - Math.floor(f);
+      const at = tr => {
+        const i = Math.floor(f) % tr.length, j = (i + 1) % tr.length;
+        return [tr[i][0] + (tr[j][0] - tr[i][0]) * k, tr[i][1] + (tr[j][1] - tr[i][1]) * k];
+      };
+      const [x, y] = at(r.b);
+      const [px, py] = r.pole ? at(r.pole) : [50, 50];
+      const s = r.field.style;
+      s.setProperty('--vx', pc(x));
+      s.setProperty('--vy', pc(y));
+      if (r.pole) {
+        s.setProperty('--px', pc(px));
+        s.setProperty('--py', pc(py));
+        r.axis.setAttribute('transform', `translate(${(px - 50).toFixed(2)} ${(py - 50).toFixed(2)})`);
+      }
+      // b's letter sits on the side of its ring facing the pole or axis: both vortices are near the rim,
+      // so this keeps the letter and its note inside the field. The note opens on the letter's side,
+      // beyond the ring, so it never covers the vortex it describes.
+      const ang = Math.atan2(y - py, x - px) + (r.side < 0 ? Math.PI : 0), reach = r.ring * 0.433 / 0.875;
+      s.setProperty('--ox', pc(reach * Math.cos(ang)));
+      s.setProperty('--oy', pc(reach * Math.sin(ang)));
+      s.setProperty('--kx', pc(43.3 * Math.cos(ang)));
+      s.setProperty('--ky', pc(43.3 * Math.sin(ang)));
+      r.tip.dataset.place = (y < py) === (r.side > 0) ? 'above' : 'below';
+    }
+    let raf = 0;
+    const tick = () => {
+      rigs.forEach(place);
+      raf = rigs.some(r => !r.video.paused) ? requestAnimationFrame(tick) : 0;
+    };
+    rigs.forEach(r => {
+      r.field.style.setProperty('--ring', `${r.ring}%`);
+      r.video.addEventListener('playing', () => { if (!raf) raf = requestAnimationFrame(tick); });
+      r.video.addEventListener('seeked', () => place(r));
+      place(r);
+    });
+
+    // The frame switch: swap the tank's loop, poster, track and wording, keeping play or pause as it was.
+    const tank = rigs.find(r => r.fig === 'lab');
+    const fig = tank.field.closest('.specimen');
+    const poster = tank.field.querySelector('.specimen-poster');
+    const source = tank.video.querySelector('source');
+    const roomAlt = poster.dataset.altLab, tankAlt = poster.alt;
+    const frameSwitch = fig.querySelector('.frame-switch');
+    tank.video.addEventListener('loadeddata', () => place(tank));
+    frameSwitch.addEventListener('change', e => {
+      const mode = e.target.value, view = tankViews[mode], v = tank.video;
+      const wasPlaying = !v.paused;
+      fig.dataset.frame = mode;
+      Object.assign(tank, { b: view.b, side: view.side });
+      poster.src = view.poster;
+      poster.alt = mode === 'lab' ? roomAlt : tankAlt;
+      v.pause();
+      v.classList.remove('has-frame', 'is-broken');
+      source.src = view.src;
+      if (wasPlaying) v.preload = 'auto';
+      v.load();
+      place(tank);
+      if (wasPlaying) v.play().catch(() => {});
+      hero.dispatchEvent(new Event('tankframe'));
+    });
+    frameSwitch.hidden = false;
+
+    // Hold both videos still while someone inspects a b, so it can be read and clicked.
+    const chips = [...hero.querySelectorAll('.hotspot--track')];
+    let held = false;
+    const inspecting = () => chips.some(c => c.classList.contains('is-hover') || c.matches(':focus-visible') || c.getAttribute('aria-expanded') === 'true');
+    function sync() {
+      const playing = rigs.filter(r => !r.video.paused);
+      if (inspecting() && playing.length) {
+        held = true;
+        hero.classList.add('is-held');
+        playing.forEach(r => r.video.pause());
+      } else if (!inspecting() && held) {
+        held = false;
+        hero.classList.remove('is-held');
+        rigs.forEach(r => { if (!r.video.classList.contains('is-broken')) r.video.play().catch(() => {}); });
+      }
+    }
+    chips.forEach(c => ['pointerenter', 'pointerleave', 'focus', 'blur', 'click'].forEach(e => c.addEventListener(e, () => setTimeout(sync))));
+    document.addEventListener('click', () => setTimeout(sync));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') setTimeout(sync); });
+  })();
+</script>
+</body>
+</html>
